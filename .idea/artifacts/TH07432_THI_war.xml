@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="TH07432_THI:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>TH07432_THI</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="TH07432_THI-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="TH07432_THI:war exploded" />
+    </root>
+  </artifact>
+</component>
